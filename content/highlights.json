@@ -1,0 +1,120 @@
+[
+  {
+    "name": "calendula",
+    "key": "calendula",
+    "image": "/images/field.jpg",
+    "alt": "Field of wildflowers with peach calendula blooms",
+    "intro": "Calendula (Calendula officinalis) is a soothing plant extract used to calm irritation, support hydration, and help minor skin injuries heal.",
+    "open": 4,
+    "benefits": [
+      [
+        "Calms redness and inflammation",
+        "Its gentle plant compounds help quiet visible redness and soothe skin that feels irritated or reactive."
+      ],
+      [
+        "Supports wound healing",
+        "Traditionally used to help minor cuts, scrapes and dry cracks recover, supporting the skin's natural renewal."
+      ],
+      [
+        "Boosts hydration",
+        "Infused in oil, calendula helps skin hold on to moisture, leaving it softer and more supple."
+      ],
+      [
+        "Barrier support",
+        "Helps reinforce the skin's protective barrier so it stays balanced against wind, sun and dryness."
+      ],
+      [
+        "Antioxidant protection",
+        "Its flavonoids help neutralize free radicals from environmental stress like UV exposure, which can contribute to premature skin aging over time. (It is not a replacement for broad-spectrum sunscreen.)"
+      ]
+    ]
+  },
+  {
+    "name": "chamomile",
+    "key": "chamomile",
+    "image": "/images/pressed.jpg",
+    "alt": "Pressed flowers and dried herbs on paper",
+    "intro": "Chamomile (Matricaria chamomilla) is a gentle, daisy-like flower long used to comfort sensitive and easily upset skin.",
+    "open": 0,
+    "benefits": [
+      [
+        "Soothes sensitive skin",
+        "A classic comfort herb for skin that reacts easily, helping it feel calm and settled."
+      ],
+      [
+        "Calms visible redness",
+        "Blue chamomile CO2 brings a soft calming touch to flushed or blotchy areas."
+      ],
+      [
+        "Softens and comforts",
+        "Steeped whole in oil, it leaves skin feeling soft, supple and cared for."
+      ]
+    ]
+  },
+  {
+    "name": "nettle",
+    "key": "nettle",
+    "image": "/images/garden.jpg",
+    "alt": "Sunlit greenhouse garden",
+    "intro": "Nettle (Urtica dioica) is a mineral-rich wild leaf, traditionally used to nourish and balance skin.",
+    "open": 0,
+    "benefits": [
+      [
+        "Mineral-rich nourishment",
+        "Naturally rich in minerals and plant compounds that feed tired, dull-looking skin."
+      ],
+      [
+        "Helps balance skin",
+        "A traditional herb for skin that swings between oily and dry."
+      ],
+      [
+        "Antioxidant support",
+        "Its green plant compounds help defend skin against everyday environmental stress."
+      ]
+    ]
+  },
+  {
+    "name": "rose",
+    "key": "rose",
+    "image": "/images/lips.jpg",
+    "alt": "Wildflowers held in the lips",
+    "intro": "Rose (Rosa damascena), as whole petals and essential oil, has been prized for centuries for softening and toning skin.",
+    "open": 0,
+    "benefits": [
+      [
+        "Softens and tones",
+        "Leaves skin feeling smooth, refined and gently toned."
+      ],
+      [
+        "Supports hydration",
+        "Helps skin feel dewy and comfortable rather than tight."
+      ],
+      [
+        "A calming ritual",
+        "Its scent turns a few drops into a moment of calm."
+      ]
+    ]
+  },
+  {
+    "name": "sea buckthorn",
+    "key": "sea buckthorn",
+    "image": "/images/sunlight.jpg",
+    "alt": "Shadow of a hand across a face in sunlight",
+    "intro": "Sea buckthorn (Hippophae rhamnoides) is a bright orange berry whose CO2 extract is naturally rich in omega fatty acids, carotenoids and vitamin E.",
+    "open": 0,
+    "benefits": [
+      [
+        "Rich in omegas",
+        "Naturally contains omega 3, 6, 7 and 9 fatty acids that nourish the skin."
+      ],
+      [
+        "Nourishes dry skin",
+        "Helps replenish skin that feels parched, rough or depleted."
+      ],
+      [
+        "Supports a radiant look",
+        "Its carotenoids lend skin a healthy, glowing look."
+      ]
+    ]
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "reviews": [
+    {
+      "quote": "[customer review in their own words — two or three lines about how the product feels and works.]",
+      "name": "[NAME]"
+    },
+    {
+      "quote": "[customer review in their own words — two or three lines about how the product feels and works.]",
+      "name": "[NAME]"
+    },
+    {
+      "quote": "[customer review in their own words — two or three lines about how the product feels and works.]",
+      "name": "[NAME]"
+    },
+    {
+      "quote": "[customer review in their own words — two or three lines about how the product feels and works.]",
+      "name": "[NAME]"
+    },
+    {
+      "quote": "[customer review in their own words — two or three lines about how the product feels and works.]",
+      "name": "[NAME]"
+    }
+  ],
+  "gallery": [
+    [
+      "/images/hero-blooms.jpg",
+      "Calendula blossoms over closed eyes"
+    ],
+    [
+      "/images/field.jpg",
+      "Wildflower field"
+    ],
+    [
+      "/images/face-peach.jpg",
+      "yerbas face serum on peach"
+    ],
+    [
+      "/images/crown.jpg",
+      "Dried flowers crowning a face against blue sky"
+    ],
+    [
+      "/images/lymph-a.jpg",
+      "Arm in soft light"
+    ],
+    [
+      "/images/lips.jpg",
+      "Wildflowers held in the lips"
+    ],
+    [
+      "/images/deep.jpg",
+      "yerbas deep relief serum"
+    ],
+    [
+      "/images/freckles.jpg",
+      "Freckled skin close-up"
+    ],
+    [
+      "/images/pressed.jpg",
+      "Pressed flowers"
+    ],
+    [
+      "/images/sunlight.jpg",
+      "Shadow of a hand across a face in sunlight"
+    ],
+    [
+      "/images/lymph-b.jpg",
+      "Shoulder in warm light"
+    ],
+    [
+      "/images/embrace.jpg",
+      "Two women embracing"
+    ],
+    [
+      "/images/eyes.jpg",
+      "yerbas eye magic serum"
+    ],
+    [
+      "/images/garden.jpg",
+      "Greenhouse garden"
+    ]
+  ],
+  "instagram": [
+    "/images/hero-blooms.jpg",
+    "/images/face-peach.jpg",
+    "/images/crown.jpg",
+    "/images/freckles.jpg",
+    "/images/pressed.jpg",
+    "/images/field.jpg"
+  ],
+  "ethos": [
+    [
+      "*",
+      "ORGANIC",
+      "Grown without synthetic pesticides or fertilizers. The base of nearly every ingredient we use."
+    ],
+    [
+      "**",
+      "WILD-CRAFTED",
+      "Gathered from plants growing in the wild, harvested by hand and with care for the stand."
+    ],
+    [
+      "^",
+      "LOCALLY SOURCED",
+      "Botanicals grown or gathered close to home in Southern California."
+    ],
+    [
+      "~",
+      "HOUSE DRIED",
+      "Herbs dried in our own space before they are steeped."
+    ],
+    [
+      "whole plant",
+      "WHOLE PLANT",
+      "Leaves, flowers and roots infused in oil, not just an isolated extract."
+    ],
+    [
+      "small batch",
+      "SMALL BATCH",
+      "Herbalist formulated and crafted in small batches in Carlsbad."
+    ]
+  ],
+  "muses": [
+    [
+      "/images/hero-blooms.jpg",
+      "[MUSE NAME]"
+    ],
+    [
+      "/images/freckles.jpg",
+      "[MUSE NAME]"
+    ],
+    [
+      "/images/sunlight.jpg",
+      "[MUSE NAME]"
+    ]
+  ],
+  "policies": {
+    "shipping": {
+      "title": "shipping & returns",
+      "sections": [
+        [
+          "PROCESSING",
+          "[YOUR PROCESSING TIME — e.g. orders ship within X business days.]"
+        ],
+        [
+          "SHIPPING RATES",
+          "[YOUR RATES AND FREE-SHIPPING THRESHOLD.]"
+        ],
+        [
+          "INTERNATIONAL",
+          "[WHERE YOU SHIP.]"
+        ],
+        [
+          "RETURNS",
+          "[YOUR RETURN POLICY — window, condition, how to start a return.]"
+        ]
+      ]
+    },
+    "terms": {
+      "title": "terms of service",
+      "sections": [
+        [
+          "OVERVIEW",
+          "[YOUR TERMS OF SERVICE — have these written or reviewed for your business.]"
+        ],
+        [
+          "ORDERS & PAYMENT",
+          "[TERMS.]"
+        ],
+        [
+          "PRODUCT USE",
+          "[TERMS, including the FDA statement and patch-test guidance.]"
+        ],
+        [
+          "CONTACT",
+          "hi@yerbas.shop"
+        ]
+      ]
+    },
+    "privacy": {
+      "title": "privacy policy",
+      "sections": [
+        [
+          "WHAT WE COLLECT",
+          "[YOUR PRIVACY POLICY — what data you collect and why.]"
+        ],
+        [
+          "HOW WE USE IT",
+          "[POLICY.]"
+        ],
+        [
+          "EMAIL & NEWSLETTER",
+          "[POLICY, including how to unsubscribe.]"
+        ],
+        [
+          "CONTACT",
+          "hi@yerbas.shop"
+        ]
+      ]
+    }
+  }
+}
