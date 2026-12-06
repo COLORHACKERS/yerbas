@@ -1,0 +1,414 @@
+{
+  "_how_to_edit": "Set \"price\" to a number in US dollars (e.g. 48 or 48.50) to make a product buyable; null shows [YOUR PRICE]. \"categories\" lists which shop tabs a product appears under (face, body, lymph, lips, cycle, essentials) — a product can be in more than one. Save, commit, and Vercel redeploys.",
+  "categories": [
+    "face",
+    "body",
+    "lymph",
+    "lips",
+    "cycle",
+    "essentials"
+  ],
+  "products": [
+    {
+      "id": "face",
+      "categories": [
+        "face"
+      ],
+      "name": "face",
+      "kind": "daily face serum",
+      "size": "30 ml",
+      "price": null,
+      "tint": "#E9E3DF",
+      "image": "/images/face.jpg",
+      "fit": "cover",
+      "blend": "multiply",
+      "alt": "yerbas face serum box and dropper bottle",
+      "benefits": "+ nourishing + restorative + brightening",
+      "greatFor": "dry skin, uneven tone, sun damage, inflammation, premature aging",
+      "howToUse": "[HOW TO USE]",
+      "ingredients": [
+        [
+          "jojoba oil*",
+          "simmondsia chinensis"
+        ],
+        [
+          "olive oil*",
+          "olea europaea"
+        ],
+        [
+          "almond oil*",
+          "prunus dulcis"
+        ],
+        [
+          "castor oil*",
+          "ricinus communis"
+        ],
+        [
+          "english lavender*",
+          "lavandula angustifolia"
+        ],
+        [
+          "rose*",
+          "rosa damascena"
+        ],
+        [
+          "dandelion leaves*~^",
+          "taraxacum officinale"
+        ],
+        [
+          "nettle leaves*",
+          "urtica dioica"
+        ],
+        [
+          "calendula flowers*",
+          "calendula officinalis"
+        ],
+        [
+          "amla*",
+          "phyllanthus emblica"
+        ],
+        [
+          "borage*",
+          "borago officinalis"
+        ],
+        [
+          "alfalfa leaf*",
+          "medicago sativa"
+        ],
+        [
+          "meadowsweet flowers*",
+          "filipendula ulmaria"
+        ],
+        [
+          "broad plantain leaf*",
+          "plantago major"
+        ],
+        [
+          "irish moss*",
+          "chondrus crispus"
+        ],
+        [
+          "comfrey*",
+          "symphytum uplandicum"
+        ],
+        [
+          "rosehip co2*",
+          "rosa rubiginosa"
+        ],
+        [
+          "sea buckthorn berry co2*",
+          "hippophae rhamnoides"
+        ],
+        [
+          "frankincense oil*",
+          "boswellia sacra & carteri"
+        ],
+        [
+          "hawaiian sandalwood oil*",
+          "santalum paniculatum"
+        ],
+        [
+          "english lavender oil*",
+          "lavandula angustifolia"
+        ],
+        [
+          "myrrh oil*",
+          "commiphora myrrha"
+        ],
+        [
+          "helichrysum oil*",
+          "helichrysum italicum"
+        ],
+        [
+          "rose oil*",
+          "rosa damascena"
+        ],
+        [
+          "carrot seed oil*",
+          "daucus carota"
+        ],
+        [
+          "vitamin e*",
+          "tocopherol (non-soy, non-gmo)"
+        ]
+      ]
+    },
+    {
+      "id": "deep",
+      "categories": [
+        "face",
+        "body"
+      ],
+      "name": "deep",
+      "kind": "deep relief serum",
+      "size": "30 ml",
+      "price": null,
+      "tint": "#CFE0D8",
+      "image": "/images/deep.jpg",
+      "fit": "cover",
+      "blend": "multiply",
+      "alt": "yerbas deep relief serum in a mint box",
+      "benefits": "+ healing + revitalizing + soothing",
+      "greatFor": "rosacea, eczema, sunburns, skin fungus, bacterial acne",
+      "howToUse": "[HOW TO USE]",
+      "ingredients": [
+        [
+          "jojoba oil*",
+          "simmondsia chinensis"
+        ],
+        [
+          "tamanu oil*",
+          "calophyllum inophyllum"
+        ],
+        [
+          "hazelnut oil*",
+          "corylus avellana"
+        ],
+        [
+          "avocado oil*",
+          "persea americana"
+        ],
+        [
+          "primrose co2*",
+          "primula vulgaris"
+        ],
+        [
+          "rose hip co2*",
+          "rosa canina"
+        ],
+        [
+          "sea buckthorn co2*",
+          "hippophae rhamnoides"
+        ],
+        [
+          "neem oil*",
+          "azadirachta indica"
+        ],
+        [
+          "calendula*",
+          "calendula officinalis"
+        ],
+        [
+          "borage*",
+          "borago officinalis"
+        ],
+        [
+          "amla*",
+          "phyllanthus emblica"
+        ],
+        [
+          "cypress oil*",
+          "cupressus sempervirens"
+        ],
+        [
+          "helichrysum oil*",
+          "helichrysum italicum"
+        ],
+        [
+          "blue tansy oil*",
+          "tanacetum annuum"
+        ],
+        [
+          "english lavender oil*",
+          "lavandula angustifolia"
+        ],
+        [
+          "blue chamomile co2*",
+          "matricaria chamomilla"
+        ],
+        [
+          "vitamin e*",
+          "tocopherol (non-soy, non-gmo)"
+        ]
+      ]
+    },
+    {
+      "id": "eyes",
+      "categories": [
+        "face"
+      ],
+      "name": "eyes",
+      "kind": "eye magic serum",
+      "size": "10 ml",
+      "price": null,
+      "tint": "#F0E8D3",
+      "image": "/images/eyes.jpg",
+      "fit": "cover",
+      "blend": "multiply",
+      "alt": "yerbas eye magic serum in a cream box",
+      "benefits": "+ toning + depuffing + activating",
+      "greatFor": "puffiness, deactivated skin, uneven texture, thin wrinkles, discoloration",
+      "howToUse": "[HOW TO USE]",
+      "ingredients": [
+        [
+          "olive oil*",
+          "olea europaea"
+        ],
+        [
+          "jojoba oil*",
+          "simmondsia chinensis"
+        ],
+        [
+          "castor oil*",
+          "ricinus communis"
+        ],
+        [
+          "almond oil*",
+          "prunus dulcis"
+        ],
+        [
+          "chamomile*",
+          "matricaria chamomilla"
+        ],
+        [
+          "rose*",
+          "rosa damascena"
+        ],
+        [
+          "willow bark*",
+          "salix alba"
+        ],
+        [
+          "sencha green tea*",
+          "camellia sinensis"
+        ],
+        [
+          "blue cornflower*",
+          "centaurea cyanus"
+        ],
+        [
+          "calendula flower*",
+          "calendula officinalis"
+        ],
+        [
+          "marigold flower*~^",
+          "tagetes erecta"
+        ],
+        [
+          "evening primrose co2*",
+          "oenothera biennis"
+        ],
+        [
+          "sea buckthorn co2*",
+          "hippophae rhamnoides"
+        ],
+        [
+          "rose oil*",
+          "rosa damascena"
+        ],
+        [
+          "chamomile oil*",
+          "matricaria chamomilla"
+        ],
+        [
+          "vitamin e*",
+          "tocopherol (non-soy, non-gmo)"
+        ]
+      ]
+    },
+    {
+      "id": "the-ritual",
+      "categories": [
+        "face"
+      ],
+      "name": "the ritual",
+      "kind": "serum trio · face + deep + eyes",
+      "size": "3 pc",
+      "price": null,
+      "tint": "#ECECEC",
+      "image": "/images/trio.jpg",
+      "fit": "contain",
+      "blend": "multiply",
+      "alt": "face, deep and eyes serums side by side",
+      "benefits": "+ the full serum collection",
+      "includes": "face daily serum (30 ml), deep relief serum (30 ml), eye magic serum (10 ml)",
+      "howToUse": "[HOW TO USE]",
+      "ingredients": []
+    },
+    {
+      "id": "face-eyes",
+      "categories": [
+        "face"
+      ],
+      "name": "face + eyes",
+      "kind": "serum duo",
+      "size": "2 pc",
+      "price": null,
+      "tint": "#ECECEC",
+      "image": "/images/duo.jpg",
+      "fit": "contain",
+      "blend": "multiply",
+      "alt": "face and eyes serums side by side",
+      "benefits": "+ a daily face + eye ritual",
+      "includes": "face daily serum (30 ml), eye magic serum (10 ml)",
+      "howToUse": "[HOW TO USE]",
+      "ingredients": []
+    },
+    {
+      "id": "loah",
+      "categories": [
+        "lips"
+      ],
+      "name": "loah",
+      "kind": "lip care",
+      "size": "soon",
+      "price": null,
+      "comingSoon": true,
+      "tint": "#D9C9C2",
+      "image": "/images/lips.jpg",
+      "fit": "cover",
+      "blend": "normal",
+      "alt": "Lips holding a sprig of white wildflowers",
+      "benefits": "lips organically activated by herbs · arriving [LAUNCH DATE]",
+      "howToUse": "",
+      "ingredients": []
+    },
+    {
+      "id": "equinox",
+      "categories": [
+        "cycle"
+      ],
+      "name": "equinox",
+      "kind": "herbal infusion",
+      "size": "16 oz",
+      "price": null,
+      "tint": "#EDE2D7",
+      "image": "/images/pressed.jpg",
+      "fit": "cover",
+      "blend": "normal",
+      "alt": "Pressed poppies, calendula and dried herbs",
+      "benefits": "formulated to synchronize with spring and the fertile months of the season",
+      "howToUse": "[HOW TO USE / BREWING]",
+      "ingredients": [
+        [
+          "violet flowers",
+          "viola odorata"
+        ],
+        [
+          "nettle leaf",
+          "urtica dioica"
+        ],
+        [
+          "chickweed",
+          "stellaria media"
+        ],
+        [
+          "dandelion leaf",
+          "taraxacum officinale"
+        ],
+        [
+          "oat straw",
+          "avena sativa"
+        ],
+        [
+          "calendula",
+          "calendula officinalis"
+        ],
+        [
+          "lemongrass",
+          "cymbopogon citratus"
+        ]
+      ]
+    }
+  ]
+}
