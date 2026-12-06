@@ -66,13 +66,32 @@ Write paragraphs separated by a blank line.
 - become a list
 ```
 
-**New product:** copy a product block in `products.json`, give it a unique `"id"` (used in the URL), a `"category"` (skin, lymph, lips, mouth, cycle, essentials) and an image in `public/images/`.
+**New product:** copy a product block in `products.json`, give it a unique `"id"` (used in the URL), `"categories"` (any of: face, body, lymph, lips, cycle, essentials) and an image in `public/images/`.
 
-## 5. Still to connect
+## 5. Email with Resend
 
-- **Newsletter & waitlists** → `app/api/subscribe/route.js` (add Mailchimp / Klaviyo / ConvertKit). Right now sign-ups are only logged.
-- **Contact form** → `app/api/contact/route.js` (e.g. Resend). Right now messages are only logged.
-- **Placeholders** to fill: prices, `[HOW TO USE]`, reviews, policies, lab dates, muses, loah launch date.
+The contact form, newsletter and waitlist sign-ups are wired to Resend.
+
+1. **Verify your domain:** Resend → Domains → add `yerbas.shop` and copy the DNS records it shows into your registrar. (Until then you can test with the sender `onboarding@resend.dev`, which only delivers to your own Resend account email.)
+2. **API key:** Resend → API Keys → create one with *Full access* (needed for Contacts).
+3. **Segments (optional):** Resend → Audience → Segments → create "Newsletter" and "Waitlist"; copy each ID.
+4. In **Vercel → Settings → Environment Variables** add:
+   | Name | Value |
+   |---|---|
+   | `RESEND_API_KEY` | `re_…` |
+   | `CONTACT_TO` | `hi@yerbas.shop` (where contact messages arrive) |
+   | `CONTACT_FROM` | `yerbas <hello@yerbas.shop>` (any address on your verified domain) |
+   | `RESEND_NEWSLETTER_SEGMENT_ID` | optional |
+   | `RESEND_WAITLIST_SEGMENT_ID` | optional |
+5. Redeploy (Deployments → ⋯ → Redeploy).
+
+What happens:
+- **Contact form** → an email to `CONTACT_TO`; hitting *reply* answers the customer.
+- **Newsletter / waitlist** → the person is added to Resend Contacts (and to the matching Segment if you set one). Send them updates from Resend → Broadcasts.
+
+## 6. Still to fill in
+
+Prices, `[HOW TO USE]`, reviews, policies, lab dates, muses, loah launch date.
 
 ## Run it locally (optional)
 

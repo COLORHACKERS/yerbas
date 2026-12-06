@@ -11,6 +11,7 @@ export default function TopBar({ variant = 'inner' }) {
     return (
       <div className="yb-topbar yb-fade" style={{ animationDelay: '.4s' }}>
         <button type="button" className="yb-icon-btn" aria-label="Open menu" onClick={() => setNavOpen(true)}><Burger color="#F4EFE7" /></button>
+        <p className="yb-topbar-tagline">ORGANIC <i>HERBAL</i> SELF CARE</p>
         <div className="yb-topbar-right">
           <button type="button" onClick={() => setCartOpen(true)} aria-label={`Open bag, ${count} items`}>BAG ({count})</button>
           <Link href="/?cat=all#shop">SHOP ALL</Link>

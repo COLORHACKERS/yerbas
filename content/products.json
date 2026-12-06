@@ -1,17 +1,19 @@
 {
-  "_how_to_edit": "Set \"price\" to a number in US dollars (e.g. 48 or 48.50) to make a product buyable. null shows [YOUR PRICE]. Save, commit, and Vercel redeploys.",
+  "_how_to_edit": "Set \"price\" to a number in US dollars (e.g. 48 or 48.50) to make a product buyable; null shows [YOUR PRICE]. \"categories\" lists which shop tabs a product appears under (face, body, lymph, lips, cycle, essentials) — a product can be in more than one. Save, commit, and Vercel redeploys.",
   "categories": [
-    "skin",
+    "face",
+    "body",
     "lymph",
     "lips",
-    "mouth",
     "cycle",
     "essentials"
   ],
   "products": [
     {
       "id": "face",
-      "category": "skin",
+      "categories": [
+        "face"
+      ],
       "name": "face",
       "kind": "daily face serum",
       "size": "30 ml",
@@ -133,7 +135,10 @@
     },
     {
       "id": "deep",
-      "category": "skin",
+      "categories": [
+        "face",
+        "body"
+      ],
       "name": "deep",
       "kind": "deep relief serum",
       "size": "30 ml",
@@ -219,7 +224,9 @@
     },
     {
       "id": "eyes",
-      "category": "skin",
+      "categories": [
+        "face"
+      ],
       "name": "eyes",
       "kind": "eye magic serum",
       "size": "10 ml",
@@ -301,7 +308,9 @@
     },
     {
       "id": "the-ritual",
-      "category": "skin",
+      "categories": [
+        "face"
+      ],
       "name": "the ritual",
       "kind": "serum trio · face + deep + eyes",
       "size": "3 pc",
@@ -318,7 +327,9 @@
     },
     {
       "id": "face-eyes",
-      "category": "skin",
+      "categories": [
+        "face"
+      ],
       "name": "face + eyes",
       "kind": "serum duo",
       "size": "2 pc",
@@ -335,7 +346,9 @@
     },
     {
       "id": "loah",
-      "category": "lips",
+      "categories": [
+        "lips"
+      ],
       "name": "loah",
       "kind": "lip care",
       "size": "soon",
@@ -352,7 +365,9 @@
     },
     {
       "id": "equinox",
-      "category": "cycle",
+      "categories": [
+        "cycle"
+      ],
       "name": "equinox",
       "kind": "herbal infusion",
       "size": "16 oz",

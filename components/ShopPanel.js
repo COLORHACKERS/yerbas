@@ -10,10 +10,11 @@ export default function ShopPanel({ products, categories }) {
   const [cat, setCat] = useState(params.get('cat') || 'all');
   useEffect(() => { setCat(params.get('cat') || 'all'); }, [params]);
   const pick = (c) => { setCat(c); router.replace(`/?cat=${c}`, { scroll: false }); };
-  const items = products.filter((p) => cat === 'all' || p.category === cat);
+  const items = products.filter((p) => cat === 'all' || (p.categories || []).includes(cat));
   const heading = cat === 'all' ? 'shop all' : cat;
   return (
     <div id="shop" className="yb-panel yb-up" style={{ animationDelay: '2.4s' }}>
+      <h2 className="yb-panel-title">ORGANIC <i>HERBAL</i> SELF CARE</h2>
       <div role="tablist" aria-label="Categories" className="yb-tabs">
         {['all', ...categories].map((c) => (
           <button key={c} type="button" role="tab" aria-selected={cat === c} onClick={() => pick(c)} className={`yb-tab ${cat === c ? 'on' : ''}`}>{c === 'all' ? 'shop all' : c}</button>

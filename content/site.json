@@ -1,4 +1,42 @@
 {
+  "hero": {
+    "headline": "herbal infused to nourish.",
+    "intro": "our formulations are plant forward with powerful herbs, to nourish and replenish. slow infusions, whipped tallows, smooth skin milks, balms, hair care and more.",
+    "bundleLabel": "build your self care bundle",
+    "bundleNote": "(coming 2027)"
+  },
+  "tiles": [
+    [
+      "face",
+      "/images/tile-face.jpg",
+      "Face with a drop of golden serum on the cheek"
+    ],
+    [
+      "body",
+      "/images/tile-body.jpg",
+      "Close-up of an arm in soft light"
+    ],
+    [
+      "lymph",
+      "/images/tile-lymph.jpg",
+      "Hands resting on the torso"
+    ],
+    [
+      "lips",
+      "/images/tile-lips.jpg",
+      "Fingertip touching sugar-scrubbed lips"
+    ],
+    [
+      "cycle",
+      "/images/tile-cycle.jpg",
+      "Close-up of an arm in soft light"
+    ],
+    [
+      "essentials",
+      "/images/tile-essentials.jpg",
+      "Hands resting on a shoulder"
+    ]
+  ],
   "reviews": [
     {
       "quote": "[customer review in their own words — two or three lines about how the product feels and works.]",

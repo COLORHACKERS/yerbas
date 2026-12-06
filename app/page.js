@@ -9,7 +9,7 @@ import { PRODUCTS, CATEGORIES, HIGHLIGHTS, SITE, foundIn } from '@/lib/content';
 
 export default function Home() {
   const highlights = HIGHLIGHTS.map((h) => ({ ...h, foundIn: foundIn(h.key).join(' · ') }));
-  const r = SITE.reviews;
+  const { hero, tiles, reviews: r } = SITE;
   const Review = ({ q }) => <figure className="yb-review"><blockquote>{q.quote}</blockquote><figcaption>— {q.name}</figcaption></figure>;
   return (
     <main>
@@ -19,26 +19,30 @@ export default function Home() {
         <div className="yb-garden-inner">
           <TopBar variant="home" />
           <div className="yb-home-logo"><Logo /></div>
-          <p className="yb-tagline yb-up" style={{ animationDelay: '1.8s' }}>ORGANIC <i>HERBAL</i> SELF CARE</p>
+
+          <div className="yb-hero-copy">
+            <h1 className="yb-display yb-hero-title yb-up" style={{ animationDelay: '1.7s' }}>{hero.headline}</h1>
+            <p className="yb-hero-intro yb-up" style={{ animationDelay: '1.9s' }}>{hero.intro}</p>
+            <a href="#newsletter" className="yb-btn-hero yb-up" style={{ animationDelay: '2.1s' }}>{hero.bundleLabel}</a>
+            <p className="yb-hero-note yb-up" style={{ animationDelay: '2.2s' }}>{hero.bundleNote}</p>
+          </div>
+
+          <nav aria-label="Shop by ritual" className="yb-tiles">
+            {tiles.map(([cat, src, alt], i) => (
+              <Link key={cat} href={`/?cat=${cat}#shop`} className="yb-card yb-tile yb-up" style={{ animationDelay: `${2.3 + i * 0.08}s` }}>
+                <img src={src} alt={alt} />
+                <span>{cat}</span>
+              </Link>
+            ))}
+          </nav>
+
           <Suspense fallback={<div className="yb-panel" style={{ minHeight: 600 }} />}>
             <ShopPanel products={PRODUCTS} categories={CATEGORIES} />
           </Suspense>
         </div>
       </section>
 
-      <section className="yb-pad-img">
-        <Link href="/?cat=skin#shop" className="yb-card yb-feature" aria-label="Shop skin" style={{ aspectRatio: '1410 / 1420' }}>
-          <img src="/images/hero-blooms.jpg" alt="Woman with two orange calendula blossoms resting over her eyes" />
-          <span className="yb-feature-label">skin</span>
-        </Link>
-      </section>
-      <section className="yb-pad-img yb-pad-bottom">
-        <Link href="/?cat=lymph#shop" className="yb-feature yb-feature-pair" aria-label="Shop lymph">
-          <div className="yb-card"><img src="/images/lymph-a.jpg" alt="Close-up of a bent arm in soft light" /></div>
-          <div className="yb-card"><img src="/images/lymph-b.jpg" alt="Bare shoulder and side in warm light" /></div>
-          <span className="yb-feature-label" style={{ bottom: '6%' }}>lymph</span>
-        </Link>
-      </section>
+      <Highlight items={highlights} />
 
       <section className="yb-reviews">
         <p className="yb-reviews-title">WHAT PEOPLE ARE SAYING...</p>
@@ -59,7 +63,6 @@ export default function Home() {
         </div>
       </section>
 
-      <Highlight items={highlights} />
       <Footer />
     </main>
   );
